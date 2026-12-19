@@ -1,0 +1,14 @@
+{
+  "name": "japanese-guard",
+  "owner": { "name": "Kuniwak" },
+  "metadata": {
+    "description": "japanese-guard プラグインを配布するマーケットプレイス"
+  },
+  "plugins": [
+    {
+      "name": "japanese-guard",
+      "description": "Claude が日本語を 1 文字も含まない応答や質問を出したとき、日本語での説明を求めて差し戻すフック",
+      "source": "./"
+    }
+  ]
+}

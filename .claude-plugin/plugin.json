@@ -1,0 +1,14 @@
+{
+  "name": "japanese-guard",
+  "version": "0.1.0",
+  "description": "Claude が日本語を 1 文字も含まない応答や質問を出したとき、日本語での説明を求めて差し戻すフック",
+  "author": {
+    "name": "Kuniwak"
+  },
+  "keywords": [
+    "japanese",
+    "hooks",
+    "language"
+  ],
+  "license": "CC0-1.0"
+}
